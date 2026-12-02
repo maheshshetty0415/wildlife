@@ -1,6 +1,15 @@
-const API_BASE =
-  import.meta.env.VITE_API_BASE_URL ||
-  (import.meta.env.DEV ? 'http://127.0.0.1:8000/api' : '/api');
+function resolveApiBase() {
+  const configured = (import.meta.env.VITE_API_BASE_URL || '').trim().replace(/\/+$/, '');
+  if (!configured) {
+    return import.meta.env.DEV ? 'http://127.0.0.1:8000/api' : '/api';
+  }
+  if (/^https?:\/\//i.test(configured) && !configured.endsWith('/api')) {
+    return `${configured}/api`;
+  }
+  return configured;
+}
+
+const API_BASE = resolveApiBase();
 
 async function request(path, options = {}) {
   const res = await fetch(`${API_BASE}${path}`, {
