@@ -1,0 +1,12 @@
+.git
+.pytest_cache
+__pycache__
+*.pyc
+backend/.venv
+backend/data/notifications.db
+backend/data/demo_active_store.json
+frontend/node_modules
+frontend/dist
+*.md
+*.log
+.env

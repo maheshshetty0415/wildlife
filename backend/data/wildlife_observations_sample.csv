@@ -1,0 +1,193 @@
+observation_id,animal_id,species,scientific_name,region,location,latitude,longitude,observation_date,population_count,conservation_status,activity_type
+OBS-0001,ANI-GAU-01,Gaur,Bos gaurus,Western Ghats,Kabini Corridor Sector A,11.9324,76.3499,2024-01-12,14,Vulnerable,Grazing
+OBS-0002,ANI-DEE-07,Spotted Deer,Axis axis,Central Highlands,Kanha Meadow Sector,22.3636,80.5702,2024-01-17,15,Least Concern,Grazing
+OBS-0003,ANI-TIG-01,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Dhikala Savanna,29.5584,78.804,2024-01-20,2,Endangered,Territorial Patrol
+OBS-0004,ANI-RHI-01,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Bagori Wetland Range,26.5971,93.1742,2024-02-05,4,Vulnerable,Grazing
+OBS-0005,ANI-TIG-10,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Bijrani Sal Woodland,29.5318,79.051,2024-02-07,2,Endangered,Resting
+OBS-0006,ANI-GAU-03,Gaur,Bos gaurus,Central Highlands,Bandhavgarh Bamboo Belt,23.7529,81.0667,2024-02-10,15,Vulnerable,Watering
+OBS-0007,ANI-TIG-04,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Dhikala Savanna,29.4781,78.7185,2024-02-13,1,Endangered,Resting
+OBS-0008,ANI-ELE-01,Asian Elephant,Elephas maximus,Western Ghats,Kabini Corridor Sector A,11.9036,76.3242,2024-02-14,8,Endangered,Foraging
+OBS-0009,ANI-DEE-14,Spotted Deer,Axis axis,Eastern Plains,Satkosia Gorge Basin,20.5429,84.8521,2024-02-22,20,Least Concern,Grazing
+OBS-0010,ANI-BEA-03,Sloth Bear,Melursus ursinus,Eastern Plains,Satkosia Gorge Basin,20.5561,84.7895,2024-02-23,2,Vulnerable,Resting
+OBS-0011,ANI-RHI-09,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Similipal Plateau,21.897,86.3184,2024-02-24,1,Vulnerable,Resting
+OBS-0012,ANI-RHI-03,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Similipal Plateau,21.9094,86.3348,2024-02-25,3,Vulnerable,Migration
+OBS-0013,ANI-DEE-10,Spotted Deer,Axis axis,Eastern Plains,Satkosia Gorge Basin,20.5162,84.839,2024-03-03,29,Least Concern,Foraging
+OBS-0014,ANI-ELE-02,Asian Elephant,Elephas maximus,Kaziranga Reserve,Kohora Central Basin,26.5564,93.3922,2024-03-08,6,Endangered,Watering
+OBS-0015,ANI-GAU-08,Gaur,Bos gaurus,Western Ghats,Nagarhole Riverbank,11.9956,76.1548,2024-03-09,17,Vulnerable,Migration
+OBS-0016,ANI-DEE-01,Spotted Deer,Axis axis,Central Highlands,Pench Buffer Corridor,21.7223,79.3105,2024-03-14,24,Least Concern,Grazing
+OBS-0017,ANI-PEA-05,Indian Peafowl,Pavo cristatus,Western Ghats,Mudumalai Ridge,11.6021,76.5666,2024-03-18,5,Least Concern,Foraging
+OBS-0018,ANI-GAU-08,Gaur,Bos gaurus,Eastern Plains,Similipal Plateau,21.985,86.3343,2024-03-25,19,Vulnerable,Migration
+OBS-0019,ANI-RHI-12,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Kohora Central Basin,26.6133,93.3919,2024-03-27,4,Vulnerable,Migration
+OBS-0020,ANI-GAU-05,Gaur,Bos gaurus,Eastern Plains,Satkosia Gorge Basin,20.5391,84.7658,2024-03-31,18,Vulnerable,Resting
+OBS-0021,ANI-ELE-09,Asian Elephant,Elephas maximus,Corbett Foothills,Bijrani Sal Woodland,29.4755,79.1003,2024-04-04,6,Endangered,Foraging
+OBS-0022,ANI-TIG-02,Bengal Tiger,Panthera tigris tigris,Sundarbans Delta,Sajnekhali Mangrove Creek,22.1026,88.7938,2024-04-11,1,Endangered,Territorial Patrol
+OBS-0023,ANI-LEO-07,Indian Leopard,Panthera pardus fusca,Central Highlands,Kanha Meadow Sector,22.2889,80.6112,2024-04-22,2,Vulnerable,Resting
+OBS-0024,ANI-LEO-10,Indian Leopard,Panthera pardus fusca,Western Ghats,Mudumalai Ridge,11.6168,76.5628,2024-04-26,3,Vulnerable,Foraging
+OBS-0025,ANI-TIG-01,Bengal Tiger,Panthera tigris tigris,Central Highlands,Bandhavgarh Bamboo Belt,23.7047,81.0352,2024-05-04,2,Endangered,Migration
+OBS-0026,ANI-LEO-03,Indian Leopard,Panthera pardus fusca,Eastern Plains,Satkosia Gorge Basin,20.5185,84.8448,2024-05-11,1,Vulnerable,Resting
+OBS-0027,ANI-ELE-01,Asian Elephant,Elephas maximus,Central Highlands,Kanha Meadow Sector,22.3057,80.5797,2024-05-19,9,Endangered,Migration
+OBS-0028,ANI-PEA-10,Indian Peafowl,Pavo cristatus,Western Ghats,Mudumalai Ridge,11.52,76.5566,2024-05-29,9,Least Concern,Foraging
+OBS-0029,ANI-PEA-13,Indian Peafowl,Pavo cristatus,Eastern Plains,Similipal Plateau,21.9502,86.3653,2024-05-31,16,Least Concern,Nesting
+OBS-0030,ANI-GAU-12,Gaur,Bos gaurus,Central Highlands,Bandhavgarh Bamboo Belt,23.7442,81.0701,2024-06-03,22,Vulnerable,Resting
+OBS-0031,ANI-GHA-08,Gharial,Gavialis gangeticus,Eastern Plains,Bhitarkanika Marsh,20.6572,86.8715,2024-06-03,1,Critically Endangered,Nesting
+OBS-0032,ANI-TIG-14,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Ramganga River Bend,29.5453,78.8596,2024-06-11,4,Endangered,Territorial Patrol
+OBS-0033,ANI-GAU-01,Gaur,Bos gaurus,Central Highlands,Bandhavgarh Bamboo Belt,23.7248,81.062,2024-06-18,12,Vulnerable,Migration
+OBS-0034,ANI-RHI-12,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Bhitarkanika Marsh,20.6959,86.8664,2024-06-26,6,Vulnerable,Migration
+OBS-0035,ANI-ELE-02,Asian Elephant,Elephas maximus,Eastern Plains,Satkosia Gorge Basin,20.5596,84.8207,2024-07-15,7,Endangered,Migration
+OBS-0036,ANI-GHA-06,Gharial,Gavialis gangeticus,Corbett Foothills,Dhikala Savanna,29.5283,78.7403,2024-07-19,2,Critically Endangered,Nesting
+OBS-0037,ANI-BEA-06,Sloth Bear,Melursus ursinus,Central Highlands,Kanha Meadow Sector,22.3283,80.6021,2024-07-20,2,Vulnerable,Territorial Patrol
+OBS-0038,ANI-RHI-01,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Bhitarkanika Marsh,20.7223,86.8989,2024-07-23,5,Vulnerable,Migration
+OBS-0039,ANI-TIG-08,Bengal Tiger,Panthera tigris tigris,Central Highlands,Kanha Meadow Sector,22.3188,80.5704,2024-07-23,1,Endangered,Resting
+OBS-0040,ANI-DEE-01,Spotted Deer,Axis axis,Eastern Plains,Similipal Plateau,21.9307,86.3087,2024-08-11,22,Least Concern,Migration
+OBS-0041,ANI-ELE-01,Asian Elephant,Elephas maximus,Eastern Plains,Bhitarkanika Marsh,20.7469,86.8341,2024-08-22,7,Endangered,Watering
+OBS-0042,ANI-PEA-04,Indian Peafowl,Pavo cristatus,Corbett Foothills,Bijrani Sal Woodland,29.5183,79.0487,2024-08-26,4,Least Concern,Foraging
+OBS-0043,ANI-TIG-12,Bengal Tiger,Panthera tigris tigris,Kaziranga Reserve,Bagori Wetland Range,26.5415,93.1274,2024-08-29,3,Endangered,Migration
+OBS-0044,ANI-TIG-02,Bengal Tiger,Panthera tigris tigris,Eastern Plains,Satkosia Gorge Basin,20.5239,84.7777,2024-09-02,2,Endangered,Migration
+OBS-0045,ANI-RHI-04,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Similipal Plateau,21.9417,86.2822,2024-09-06,7,Vulnerable,Migration
+OBS-0046,ANI-GAU-11,Gaur,Bos gaurus,Central Highlands,Bandhavgarh Bamboo Belt,23.6735,81.0736,2024-09-12,8,Vulnerable,Resting
+OBS-0047,ANI-DEE-11,Spotted Deer,Axis axis,Corbett Foothills,Bijrani Sal Woodland,29.5233,79.123,2024-09-14,35,Least Concern,Foraging
+OBS-0048,ANI-GAU-05,Gaur,Bos gaurus,Western Ghats,Kabini Corridor Sector A,11.9764,76.3108,2024-09-23,4,Vulnerable,Watering
+OBS-0049,ANI-RHI-04,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Similipal Plateau,21.93,86.3266,2024-10-08,1,Vulnerable,Watering
+OBS-0050,ANI-TIG-01,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Bijrani Sal Woodland,29.4448,79.0808,2024-10-18,3,Endangered,Resting
+OBS-0051,ANI-GAU-05,Gaur,Bos gaurus,Western Ghats,Kabini Corridor Sector A,11.9343,76.3384,2024-11-01,13,Vulnerable,Watering
+OBS-0052,ANI-PEA-05,Indian Peafowl,Pavo cristatus,Western Ghats,Mudumalai Ridge,11.5461,76.5861,2024-11-01,3,Least Concern,Nesting
+OBS-0053,ANI-ELE-01,Asian Elephant,Elephas maximus,Western Ghats,Mudumalai Ridge,11.5248,76.5016,2024-11-10,10,Endangered,Migration
+OBS-0054,ANI-GAU-12,Gaur,Bos gaurus,Central Highlands,Bandhavgarh Bamboo Belt,23.7647,81.0666,2024-11-12,16,Vulnerable,Grazing
+OBS-0055,ANI-DEE-10,Spotted Deer,Axis axis,Central Highlands,Bandhavgarh Bamboo Belt,23.7353,81.014,2024-11-14,35,Least Concern,Migration
+OBS-0056,ANI-DEE-12,Spotted Deer,Axis axis,Corbett Foothills,Dhikala Savanna,29.5185,78.8277,2024-11-18,12,Least Concern,Foraging
+OBS-0057,ANI-RHI-01,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Kohora Central Basin,26.5772,93.4416,2024-11-19,4,Vulnerable,Watering
+OBS-0058,ANI-ELE-05,Asian Elephant,Elephas maximus,Eastern Plains,Similipal Plateau,21.9635,86.3242,2024-11-23,4,Endangered,Foraging
+OBS-0059,ANI-ELE-02,Asian Elephant,Elephas maximus,Kaziranga Reserve,Bagori Wetland Range,26.5959,93.174,2024-12-03,6,Endangered,Foraging
+OBS-0060,ANI-GHA-07,Gharial,Gavialis gangeticus,Eastern Plains,Satkosia Gorge Basin,20.5867,84.8719,2024-12-03,4,Critically Endangered,Watering
+OBS-0061,ANI-ELE-14,Asian Elephant,Elephas maximus,Corbett Foothills,Ramganga River Bend,29.5255,78.9214,2024-12-05,9,Endangered,Resting
+OBS-0062,ANI-GAU-01,Gaur,Bos gaurus,Western Ghats,Kabini Corridor Sector A,11.956,76.3114,2024-12-09,15,Vulnerable,Grazing
+OBS-0063,ANI-BEA-08,Sloth Bear,Melursus ursinus,Western Ghats,Bandipur Grassland Zone,11.6559,76.6624,2024-12-19,3,Vulnerable,Resting
+OBS-0064,ANI-TIG-14,Bengal Tiger,Panthera tigris tigris,Kaziranga Reserve,Kohora Central Basin,26.5321,93.3764,2024-12-21,4,Endangered,Watering
+OBS-0065,ANI-BEA-12,Sloth Bear,Melursus ursinus,Western Ghats,Bandipur Grassland Zone,11.7071,76.6858,2024-12-24,4,Vulnerable,Territorial Patrol
+OBS-0066,ANI-BEA-13,Sloth Bear,Melursus ursinus,Eastern Plains,Satkosia Gorge Basin,20.4794,84.8455,2024-12-24,2,Vulnerable,Foraging
+OBS-0067,ANI-ELE-13,Asian Elephant,Elephas maximus,Corbett Foothills,Bijrani Sal Woodland,29.4309,79.1166,2024-12-28,9,Endangered,Watering
+OBS-0068,ANI-ELE-13,Asian Elephant,Elephas maximus,Eastern Plains,Bhitarkanika Marsh,20.765,86.8243,2025-01-03,9,Endangered,Resting
+OBS-0069,ANI-GAU-12,Gaur,Bos gaurus,Central Highlands,Pench Buffer Corridor,21.7989,79.3504,2025-01-14,20,Vulnerable,Watering
+OBS-0070,ANI-DEE-01,Spotted Deer,Axis axis,Central Highlands,Pench Buffer Corridor,21.7251,79.3216,2025-01-17,28,Least Concern,Grazing
+OBS-0071,ANI-TIG-01,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Ramganga River Bend,29.4936,78.926,2025-01-25,2,Endangered,Territorial Patrol
+OBS-0072,ANI-LEO-04,Indian Leopard,Panthera pardus fusca,Central Highlands,Kanha Meadow Sector,22.2982,80.6238,2025-02-01,1,Vulnerable,Resting
+OBS-0073,ANI-ELE-08,Asian Elephant,Elephas maximus,Corbett Foothills,Ramganga River Bend,29.5131,78.9111,2025-02-07,5,Endangered,Watering
+OBS-0074,ANI-RHI-11,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Satkosia Gorge Basin,20.5015,84.7601,2025-02-15,4,Vulnerable,Grazing
+OBS-0075,ANI-ELE-01,Asian Elephant,Elephas maximus,Western Ghats,Bandipur Grassland Zone,11.6698,76.5916,2025-02-18,11,Endangered,Foraging
+OBS-0076,ANI-ELE-14,Asian Elephant,Elephas maximus,Corbett Foothills,Bijrani Sal Woodland,29.4153,79.108,2025-02-20,17,Endangered,Migration
+OBS-0077,ANI-GAU-05,Gaur,Bos gaurus,Western Ghats,Nagarhole Riverbank,12.0745,76.0778,2025-02-28,4,Vulnerable,Watering
+OBS-0078,ANI-BEA-12,Sloth Bear,Melursus ursinus,Western Ghats,Mudumalai Ridge,11.6061,76.5912,2025-03-06,2,Vulnerable,Foraging
+OBS-0079,ANI-RHI-01,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Bagori Wetland Range,26.5783,93.1384,2025-03-11,5,Vulnerable,Grazing
+OBS-0080,ANI-GAU-13,Gaur,Bos gaurus,Eastern Plains,Similipal Plateau,21.932,86.3562,2025-03-13,6,Vulnerable,Watering
+OBS-0081,ANI-PEA-10,Indian Peafowl,Pavo cristatus,Eastern Plains,Satkosia Gorge Basin,20.5594,84.7899,2025-03-16,9,Least Concern,Nesting
+OBS-0082,ANI-TIG-02,Bengal Tiger,Panthera tigris tigris,Sundarbans Delta,Dobanki Estuary,22.0185,88.7394,2025-03-16,2,Endangered,Watering
+OBS-0083,ANI-ELE-07,Asian Elephant,Elephas maximus,Eastern Plains,Similipal Plateau,21.8756,86.3276,2025-03-17,17,Endangered,Watering
+OBS-0084,ANI-TIG-12,Bengal Tiger,Panthera tigris tigris,Central Highlands,Kanha Meadow Sector,22.3903,80.5645,2025-03-22,1,Endangered,Resting
+OBS-0085,ANI-GHA-11,Gharial,Gavialis gangeticus,Eastern Plains,Similipal Plateau,21.9249,86.3764,2025-03-24,2,Critically Endangered,Resting
+OBS-0086,ANI-TIG-11,Bengal Tiger,Panthera tigris tigris,Central Highlands,Bandhavgarh Bamboo Belt,23.7821,81.0303,2025-03-29,3,Endangered,Migration
+OBS-0087,ANI-TIG-04,Bengal Tiger,Panthera tigris tigris,Central Highlands,Bandhavgarh Bamboo Belt,23.7395,81.0123,2025-04-01,3,Endangered,Watering
+OBS-0088,ANI-ELE-02,Asian Elephant,Elephas maximus,Corbett Foothills,Bijrani Sal Woodland,29.4381,79.0759,2025-04-21,8,Endangered,Migration
+OBS-0089,ANI-GAU-04,Gaur,Bos gaurus,Eastern Plains,Bhitarkanika Marsh,20.6972,86.8585,2025-05-12,22,Vulnerable,Grazing
+OBS-0090,ANI-ELE-11,Asian Elephant,Elephas maximus,Kaziranga Reserve,Agoratoli Floodplain,26.6252,93.5477,2025-05-14,6,Endangered,Migration
+OBS-0091,ANI-ELE-13,Asian Elephant,Elephas maximus,Western Ghats,Mudumalai Ridge,11.6145,76.4986,2025-05-19,18,Endangered,Watering
+OBS-0092,ANI-GAU-01,Gaur,Bos gaurus,Central Highlands,Pench Buffer Corridor,21.7613,79.332,2025-05-29,13,Vulnerable,Migration
+OBS-0093,ANI-DEE-03,Spotted Deer,Axis axis,Western Ghats,Nagarhole Riverbank,11.9864,76.1046,2025-06-02,29,Least Concern,Watering
+OBS-0094,ANI-ELE-01,Asian Elephant,Elephas maximus,Central Highlands,Kanha Meadow Sector,22.3518,80.6276,2025-06-12,9,Endangered,Migration
+OBS-0095,ANI-TIG-01,Bengal Tiger,Panthera tigris tigris,Central Highlands,Pench Buffer Corridor,21.7069,79.3213,2025-07-09,2,Endangered,Migration
+OBS-0096,ANI-DEE-01,Spotted Deer,Axis axis,Western Ghats,Bandipur Grassland Zone,11.6416,76.6505,2025-07-26,20,Least Concern,Migration
+OBS-0097,ANI-RHI-01,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Similipal Plateau,21.959,86.3124,2025-08-05,4,Vulnerable,Migration
+OBS-0098,ANI-LEO-05,Indian Leopard,Panthera pardus fusca,Western Ghats,Bandipur Grassland Zone,11.6927,76.6543,2025-08-08,1,Vulnerable,Resting
+OBS-0099,ANI-TIG-02,Bengal Tiger,Panthera tigris tigris,Eastern Plains,Bhitarkanika Marsh,20.7154,86.8979,2025-08-19,2,Endangered,Migration
+OBS-0100,ANI-TIG-11,Bengal Tiger,Panthera tigris tigris,Sundarbans Delta,Dobanki Estuary,21.9339,88.7007,2025-08-29,2,Endangered,Watering
+OBS-0101,ANI-PEA-06,Indian Peafowl,Pavo cristatus,Corbett Foothills,Bijrani Sal Woodland,29.4846,79.0711,2025-09-08,9,Least Concern,Resting
+OBS-0102,ANI-ELE-02,Asian Elephant,Elephas maximus,Kaziranga Reserve,Agoratoli Floodplain,26.6616,93.5418,2025-09-14,7,Endangered,Grazing
+OBS-0103,ANI-TIG-12,Bengal Tiger,Panthera tigris tigris,Kaziranga Reserve,Agoratoli Floodplain,26.6462,93.506,2025-09-14,2,Endangered,Migration
+OBS-0104,ANI-BEA-10,Sloth Bear,Melursus ursinus,Central Highlands,Pench Buffer Corridor,21.6863,79.3549,2025-09-19,3,Vulnerable,Resting
+OBS-0105,ANI-TIG-14,Bengal Tiger,Panthera tigris tigris,Sundarbans Delta,Sajnekhali Mangrove Creek,22.1817,88.8351,2025-09-21,4,Endangered,Territorial Patrol
+OBS-0106,ANI-DEE-04,Spotted Deer,Axis axis,Central Highlands,Kanha Meadow Sector,22.3522,80.57,2025-09-28,37,Least Concern,Grazing
+OBS-0107,ANI-RHI-10,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Agoratoli Floodplain,26.6919,93.4641,2025-10-02,1,Vulnerable,Grazing
+OBS-0108,ANI-GHA-12,Gharial,Gavialis gangeticus,Corbett Foothills,Bijrani Sal Woodland,29.4171,79.0847,2025-10-04,2,Critically Endangered,Nesting
+OBS-0109,ANI-ELE-01,Asian Elephant,Elephas maximus,Western Ghats,Mudumalai Ridge,11.5399,76.5412,2025-10-05,12,Endangered,Watering
+OBS-0110,ANI-RHI-08,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Satkosia Gorge Basin,20.4729,84.8269,2025-10-05,7,Vulnerable,Grazing
+OBS-0111,ANI-ELE-07,Asian Elephant,Elephas maximus,Eastern Plains,Bhitarkanika Marsh,20.6977,86.816,2025-10-09,10,Endangered,Migration
+OBS-0112,ANI-TIG-09,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Ramganga River Bend,29.5093,78.9245,2025-10-25,1,Endangered,Territorial Patrol
+OBS-0113,ANI-DEE-11,Spotted Deer,Axis axis,Western Ghats,Mudumalai Ridge,11.5975,76.4878,2025-10-27,35,Least Concern,Grazing
+OBS-0114,ANI-PEA-08,Indian Peafowl,Pavo cristatus,Eastern Plains,Bhitarkanika Marsh,20.7568,86.8363,2025-10-27,4,Least Concern,Nesting
+OBS-0115,ANI-TIG-07,Bengal Tiger,Panthera tigris tigris,Central Highlands,Bandhavgarh Bamboo Belt,23.7245,80.9872,2025-10-27,3,Endangered,Territorial Patrol
+OBS-0116,ANI-LEO-09,Indian Leopard,Panthera pardus fusca,Central Highlands,Kanha Meadow Sector,22.3558,80.6598,2025-10-30,3,Vulnerable,Resting
+OBS-0117,ANI-BEA-11,Sloth Bear,Melursus ursinus,Eastern Plains,Bhitarkanika Marsh,20.736,86.8681,2025-11-03,1,Vulnerable,Territorial Patrol
+OBS-0118,ANI-GAU-01,Gaur,Bos gaurus,Western Ghats,Nagarhole Riverbank,12.0004,76.1152,2025-11-04,16,Vulnerable,Watering
+OBS-0119,ANI-TIG-11,Bengal Tiger,Panthera tigris tigris,Kaziranga Reserve,Bagori Wetland Range,26.5467,93.1679,2025-11-07,2,Endangered,Migration
+OBS-0120,ANI-ELE-12,Asian Elephant,Elephas maximus,Corbett Foothills,Dhikala Savanna,29.483,78.7668,2025-11-09,10,Endangered,Migration
+OBS-0121,ANI-PEA-11,Indian Peafowl,Pavo cristatus,Eastern Plains,Similipal Plateau,21.9568,86.3294,2025-11-10,10,Least Concern,Foraging
+OBS-0122,ANI-ELE-07,Asian Elephant,Elephas maximus,Eastern Plains,Satkosia Gorge Basin,20.4816,84.832,2025-11-16,6,Endangered,Watering
+OBS-0123,ANI-ELE-14,Asian Elephant,Elephas maximus,Corbett Foothills,Bijrani Sal Woodland,29.4656,79.033,2025-11-17,6,Endangered,Resting
+OBS-0124,ANI-GHA-07,Gharial,Gavialis gangeticus,Corbett Foothills,Ramganga River Bend,29.4699,78.8366,2025-11-17,2,Critically Endangered,Resting
+OBS-0125,ANI-GAU-07,Gaur,Bos gaurus,Western Ghats,Kabini Corridor Sector A,11.9536,76.3272,2025-11-19,48,Vulnerable,Grazing
+OBS-0126,ANI-GAU-10,Gaur,Bos gaurus,Eastern Plains,Similipal Plateau,21.9789,86.3512,2025-11-19,8,Vulnerable,Grazing
+OBS-0127,ANI-RHI-04,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Satkosia Gorge Basin,20.5617,84.7587,2025-11-22,4,Vulnerable,Grazing
+OBS-0128,ANI-TIG-13,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Ramganga River Bend,29.4692,78.9071,2025-11-26,4,Endangered,Territorial Patrol
+OBS-0129,ANI-TIG-01,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Ramganga River Bend,29.5305,78.8642,2025-11-28,3,Endangered,Watering
+OBS-0130,ANI-DEE-07,Spotted Deer,Axis axis,Western Ghats,Mudumalai Ridge,11.5784,76.5736,2025-12-03,11,Least Concern,Grazing
+OBS-0131,ANI-BEA-05,Sloth Bear,Melursus ursinus,Eastern Plains,Satkosia Gorge Basin,20.5389,84.8296,2025-12-17,1,Vulnerable,Resting
+OBS-0132,ANI-ELE-06,Asian Elephant,Elephas maximus,Western Ghats,Kabini Corridor Sector A,11.9562,76.3108,2025-12-17,8,Endangered,Migration
+OBS-0133,ANI-DEE-10,Spotted Deer,Axis axis,Corbett Foothills,Ramganga River Bend,29.4942,78.8979,2025-12-21,22,Least Concern,Grazing
+OBS-0134,ANI-LEO-04,Indian Leopard,Panthera pardus fusca,Corbett Foothills,Dhikala Savanna,29.5079,78.8038,2025-12-21,3,Vulnerable,Territorial Patrol
+OBS-0135,ANI-TIG-14,Bengal Tiger,Panthera tigris tigris,Central Highlands,Pench Buffer Corridor,21.7896,79.3281,2025-12-22,2,Endangered,Territorial Patrol
+OBS-0136,ANI-RHI-08,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Agoratoli Floodplain,26.639,93.5093,2025-12-23,1,Vulnerable,Grazing
+OBS-0137,ANI-RHI-13,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Bagori Wetland Range,26.5611,93.2072,2025-12-23,6,Vulnerable,Migration
+OBS-0138,ANI-LEO-05,Indian Leopard,Panthera pardus fusca,Western Ghats,Nagarhole Riverbank,12.037,76.158,2026-01-01,1,Vulnerable,Resting
+OBS-0139,ANI-DEE-01,Spotted Deer,Axis axis,Central Highlands,Pench Buffer Corridor,21.7775,79.3443,2026-01-08,26,Least Concern,Foraging
+OBS-0140,ANI-PEA-10,Indian Peafowl,Pavo cristatus,Western Ghats,Nagarhole Riverbank,12.0611,76.101,2026-01-19,15,Least Concern,Nesting
+OBS-0141,ANI-GHA-09,Gharial,Gavialis gangeticus,Eastern Plains,Similipal Plateau,21.9863,86.3941,2026-01-22,3,Critically Endangered,Resting
+OBS-0142,ANI-BEA-10,Sloth Bear,Melursus ursinus,Central Highlands,Bandhavgarh Bamboo Belt,23.7778,81.0406,2026-01-28,1,Vulnerable,Resting
+OBS-0143,ANI-TIG-02,Bengal Tiger,Panthera tigris tigris,Sundarbans Delta,Dobanki Estuary,21.9851,88.7354,2026-01-30,2,Endangered,Territorial Patrol
+OBS-0144,ANI-TIG-11,Bengal Tiger,Panthera tigris tigris,Sundarbans Delta,Dobanki Estuary,22.0061,88.7704,2026-01-30,3,Endangered,Resting
+OBS-0145,ANI-DEE-09,Spotted Deer,Axis axis,Western Ghats,Kabini Corridor Sector A,11.9858,76.3687,2026-02-02,30,Least Concern,Migration
+OBS-0146,ANI-ELE-01,Asian Elephant,Elephas maximus,Western Ghats,Kabini Corridor Sector A,11.9623,76.315,2026-02-11,10,Endangered,Foraging
+OBS-0147,ANI-DEE-03,Spotted Deer,Axis axis,Eastern Plains,Bhitarkanika Marsh,20.7312,86.9176,2026-02-17,12,Least Concern,Foraging
+OBS-0148,ANI-PEA-10,Indian Peafowl,Pavo cristatus,Western Ghats,Bandipur Grassland Zone,11.7079,76.6741,2026-02-22,8,Least Concern,Nesting
+OBS-0149,ANI-ELE-10,Asian Elephant,Elephas maximus,Kaziranga Reserve,Agoratoli Floodplain,26.6454,93.4621,2026-02-23,13,Endangered,Watering
+OBS-0150,ANI-RHI-01,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Bagori Wetland Range,26.6009,93.1649,2026-02-24,5,Vulnerable,Resting
+OBS-0151,ANI-DEE-09,Spotted Deer,Axis axis,Central Highlands,Kanha Meadow Sector,22.3465,80.5965,2026-03-11,86,Least Concern,Migration
+OBS-0152,ANI-ELE-08,Asian Elephant,Elephas maximus,Central Highlands,Kanha Meadow Sector,22.3465,80.5965,2026-03-18,34,Endangered,Watering
+OBS-0153,ANI-ELE-02,Asian Elephant,Elephas maximus,Eastern Plains,Bhitarkanika Marsh,20.6909,86.8327,2026-03-19,8,Endangered,Migration
+OBS-0154,ANI-DEE-14,Spotted Deer,Axis axis,Central Highlands,Pench Buffer Corridor,21.7743,79.2781,2026-03-21,39,Least Concern,Watering
+OBS-0155,ANI-PEA-05,Indian Peafowl,Pavo cristatus,Eastern Plains,Satkosia Gorge Basin,20.5315,84.8633,2026-03-30,10,Least Concern,Resting
+OBS-0156,ANI-DEE-08,Spotted Deer,Axis axis,Eastern Plains,Similipal Plateau,21.884,86.3729,2026-03-31,24,Least Concern,Watering
+OBS-0157,ANI-RHI-08,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Bhitarkanika Marsh,20.749,86.8163,2026-03-31,2,Vulnerable,Resting
+OBS-0158,ANI-ELE-04,Asian Elephant,Elephas maximus,Eastern Plains,Similipal Plateau,21.878,86.3132,2026-04-02,12,Endangered,Foraging
+OBS-0159,ANI-ELE-09,Asian Elephant,Elephas maximus,Eastern Plains,Satkosia Gorge Basin,20.5755,84.7589,2026-04-13,15,Endangered,Resting
+OBS-0160,ANI-TIG-01,Bengal Tiger,Panthera tigris tigris,Central Highlands,Bandhavgarh Bamboo Belt,23.7041,81.0583,2026-04-14,2,Endangered,Migration
+OBS-0161,ANI-GAU-09,Gaur,Bos gaurus,Eastern Plains,Satkosia Gorge Basin,20.5876,84.7675,2026-04-21,8,Vulnerable,Resting
+OBS-0162,ANI-GAU-07,Gaur,Bos gaurus,Central Highlands,Kanha Meadow Sector,22.3783,80.6051,2026-04-29,13,Vulnerable,Resting
+OBS-0163,ANI-BEA-10,Sloth Bear,Melursus ursinus,Western Ghats,Kabini Corridor Sector A,11.8855,76.3267,2026-05-08,4,Vulnerable,Resting
+OBS-0164,ANI-GAU-10,Gaur,Bos gaurus,Eastern Plains,Similipal Plateau,21.9224,86.2837,2026-05-08,11,Vulnerable,Watering
+OBS-0165,ANI-GAU-01,Gaur,Bos gaurus,Central Highlands,Bandhavgarh Bamboo Belt,23.6828,81.0421,2026-05-15,14,Vulnerable,Migration
+OBS-0166,ANI-DEE-07,Spotted Deer,Axis axis,Corbett Foothills,Ramganga River Bend,29.4618,78.9104,2026-05-19,28,Least Concern,Grazing
+OBS-0167,ANI-DEE-13,Spotted Deer,Axis axis,Central Highlands,Kanha Meadow Sector,22.3538,80.5703,2026-05-28,21,Least Concern,Watering
+OBS-0168,ANI-RHI-11,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Agoratoli Floodplain,26.6007,93.5563,2026-05-31,7,Vulnerable,Resting
+OBS-0169,ANI-DEE-10,Spotted Deer,Axis axis,Western Ghats,Mudumalai Ridge,11.541,76.5036,2026-06-10,35,Least Concern,Watering
+OBS-0170,ANI-ELE-01,Asian Elephant,Elephas maximus,Central Highlands,Bandhavgarh Bamboo Belt,23.7097,80.9967,2026-06-20,11,Endangered,Migration
+OBS-0171,ANI-TIG-08,Bengal Tiger,Panthera tigris tigris,Kaziranga Reserve,Bagori Wetland Range,26.6098,93.2045,2026-07-08,4,Endangered,Migration
+OBS-0172,ANI-TIG-12,Bengal Tiger,Panthera tigris tigris,Central Highlands,Pench Buffer Corridor,21.695,79.2775,2026-07-18,2,Endangered,Migration
+OBS-0173,ANI-DEE-01,Spotted Deer,Axis axis,Eastern Plains,Similipal Plateau,21.938,86.3393,2026-07-19,24,Least Concern,Migration
+OBS-0174,ANI-TIG-08,Bengal Tiger,Panthera tigris tigris,Sundarbans Delta,Sajnekhali Mangrove Creek,22.1587,88.7958,2026-07-20,2,Endangered,Resting
+OBS-0175,ANI-TIG-08,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Dhikala Savanna,29.5887,78.7799,2026-07-26,3,Endangered,Migration
+OBS-0176,ANI-ELE-13,Asian Elephant,Elephas maximus,Eastern Plains,Satkosia Gorge Basin,20.5248,84.7939,2026-07-30,7,Endangered,Migration
+OBS-0177,ANI-LEO-08,Indian Leopard,Panthera pardus fusca,Western Ghats,Bandipur Grassland Zone,11.6689,76.649,2026-08-20,2,Vulnerable,Foraging
+OBS-0178,ANI-ELE-02,Asian Elephant,Elephas maximus,Kaziranga Reserve,Agoratoli Floodplain,26.6303,93.4961,2026-08-27,9,Endangered,Watering
+OBS-0179,ANI-ELE-12,Asian Elephant,Elephas maximus,Eastern Plains,Similipal Plateau,21.888,86.3477,2026-09-05,3,Endangered,Foraging
+OBS-0180,ANI-RHI-07,Indian Rhinoceros,Rhinoceros unicornis,Eastern Plains,Bhitarkanika Marsh,20.6581,86.9067,2026-09-16,6,Vulnerable,Resting
+OBS-0181,ANI-DEE-08,Spotted Deer,Axis axis,Eastern Plains,Satkosia Gorge Basin,20.5404,84.7804,2026-09-18,20,Least Concern,Foraging
+OBS-0182,ANI-TIG-01,Bengal Tiger,Panthera tigris tigris,Corbett Foothills,Ramganga River Bend,29.5168,78.9059,2026-09-21,3,Endangered,Territorial Patrol
+OBS-0183,ANI-LEO-14,Indian Leopard,Panthera pardus fusca,Western Ghats,Kabini Corridor Sector A,11.8876,76.3394,2026-09-23,2,Vulnerable,Territorial Patrol
+OBS-0184,ANI-TIG-14,Bengal Tiger,Panthera tigris tigris,Kaziranga Reserve,Agoratoli Floodplain,26.6873,93.4641,2026-09-27,4,Endangered,Migration
+OBS-0185,ANI-ELE-10,Asian Elephant,Elephas maximus,Corbett Foothills,Bijrani Sal Woodland,29.4339,79.0386,2026-10-02,16,Endangered,Watering
+OBS-0186,ANI-DEE-08,Spotted Deer,Axis axis,Eastern Plains,Bhitarkanika Marsh,20.6665,86.9225,2026-10-08,24,Least Concern,Grazing
+OBS-0187,ANI-RHI-06,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Bagori Wetland Range,26.5895,93.1561,2026-10-14,19,Vulnerable,Migration
+OBS-0188,ANI-TIG-08,Bengal Tiger,Panthera tigris tigris,Sundarbans Delta,Sajnekhali Mangrove Creek,22.1363,88.8162,2026-10-22,8,Endangered,Territorial Patrol
+OBS-0189,ANI-GHA-05,Gharial,Gavialis gangeticus,Corbett Foothills,Ramganga River Bend,29.5291,78.936,2026-10-26,3,Critically Endangered,Resting
+OBS-0190,ANI-PEA-14,Indian Peafowl,Pavo cristatus,Eastern Plains,Similipal Plateau,21.9241,86.3704,2026-10-30,16,Least Concern,Nesting
+OBS-0191,ANI-RHI-03,Indian Rhinoceros,Rhinoceros unicornis,Kaziranga Reserve,Agoratoli Floodplain,26.6471,93.5686,2026-11-17,6,Vulnerable,Resting
+OBS-0192,ANI-ELE-03,Asian Elephant,Elephas maximus,Eastern Plains,Satkosia Gorge Basin,20.5465,84.8122,2026-11-19,8,Endangered,Watering

@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: wildlife-conservation-analytics
+    runtime: docker
+    dockerfilePath: ./Dockerfile.render
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATA_MODE
+        value: demo
+      - key: SERVE_FRONTEND
+        value: "true"
+      - key: CORS_ORIGINS
+        value: "*"

@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #ffffff;
+    color: #1f2937;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f9fafb;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Leaflet map container clean rounded styling */
+.leaflet-container {
+  font-family: 'Inter', system-ui, sans-serif;
+  border-radius: 0.75rem;
+  z-index: 1;
+}
+
+/* Refined photographic animations */
+@keyframes hero-kenburns {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.045);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes hero-text-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes page-fade-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-kenburns {
+  animation: hero-kenburns 22s ease-in-out infinite;
+}
+
+.animate-hero-text {
+  animation: hero-text-enter 550ms ease-out both;
+}
+
+.animate-page-enter {
+  animation: page-fade-enter 280ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-kenburns,
+  .animate-hero-text,
+  .animate-page-enter {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* Print styling for Reports page */
+@media print {
+  aside,
+  header,
+  .no-print,
+  .wildlife-print-hide {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+  .print-card {
+    box-shadow: none !important;
+    border-color: #d1d5db !important;
+  }
+}
